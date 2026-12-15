@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="ru" class="page">
+  @include('partials/head.html')
+
+  <body class="page__body page__body--hero">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main home" id="top">
+        <section class="bannert">
+          <div class="container bannert-width">
+            <div class="bannert__wrapp">
+              <img src="img/main/bannert.png" alt="" />
+              <div class="bannert__main">
+                <p class="bannert__badge">
+                  «АКАДЕМИЯ КРАСОТЫ АЭЛИТА» В ОМСКЕ с 1996 года
+                </p>
+                <div class="bannert__info">
+                  <h1>Выглядеть свежо<br />и оставаться собой</h1>
+                  <p>
+                    Косметология и уход с 1996 года. Врач подберёт
+                    бережное решение для вашей кожи — без лишних процедур и
+                    неестественных изменений.
+                  </p>
+                </div>
+                <div class="bannert__btns">
+                  <button class="bannert__btn btn-brown btn-reset">
+                    Записаться на консультацию
+                  </button>
+                  <a class="bannert__phone" href="#">
+                    <div class="bannert__tell">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <g clip-path="url(#clip0_750_8487)">
+                          <path
+                            d="M9.22164 11.0456C9.35933 11.1088 9.51446 11.1233 9.66147 11.0866C9.80847 11.0498 9.93859 10.9641 10.0304 10.8436L10.2671 10.5336C10.3913 10.368 10.5523 10.2335 10.7375 10.141C10.9226 10.0484 11.1268 10.0002 11.3338 10.0002H13.334C13.6876 10.0002 14.0268 10.1407 14.2769 10.3907C14.5269 10.6408 14.6674 10.98 14.6674 11.3336V13.3338C14.6674 13.6874 14.5269 14.0266 14.2769 14.2767C14.0268 14.5267 13.6876 14.6672 13.334 14.6672C10.1511 14.6672 7.09862 13.4028 4.84801 11.1522C2.59739 8.90161 1.33301 5.84912 1.33301 2.66626C1.33301 2.31261 1.47349 1.97345 1.72356 1.72338C1.97363 1.47331 2.3128 1.33282 2.66645 1.33282H4.66661C5.02026 1.33282 5.35942 1.47331 5.60949 1.72338C5.85956 1.97345 6.00005 2.31261 6.00005 2.66626V4.66642C6.00005 4.87343 5.95185 5.0776 5.85927 5.26276C5.7667 5.44791 5.63228 5.60897 5.46667 5.73318L5.15465 5.9672C5.03225 6.06065 4.94598 6.1936 4.91049 6.34346C4.875 6.49331 4.89248 6.65083 4.95996 6.78926C5.87116 8.63999 7.36977 10.1367 9.22164 11.0456Z"
+                            stroke-linecap="round"
+                            stroke="white"
+                          />
+                        </g>
+                        <defs>
+                          <clipPath id="clip0_750_8487">
+                            <rect width="16" height="16" fill="white" />
+                          </clipPath>
+                        </defs>
+                      </svg>
+                    </div>
+                    <div class="bannert__call">
+                      <span>Позвонить нам</span>
+                      <span>+7 (929) 360‑85‑60</span>
+                    </div>
+                  </a>
+                </div>
+                <p class="bannert__consult">
+                  Консультация врача — <strong>от 1000 ₽</strong>
+                </p>
+              </div>
+              <p class="bannert__years">
+                <span>30</span>
+                <span>лет заботы<br />о естественной красоте</span>
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="concerns" id="concerns">
+          <div class="container">
+            <div class="concerns__intro">
+              <h2>Что вас беспокоит?</h2>
+              <p>
+                Выберите, что хотелось бы изменить. Расскажем, почему так
+                происходит и какие есть бережные решения, — а подобрать
+                подходящее поможет врач.
+              </p>
+            </div>
+
+            <ul class="concerns__filters">
+              <li class="active">
+                <button class="btn-reset btn-hover-brown">Лицо</button>
+              </li>
+              <li>
+                <button class="btn-reset btn-hover-brown">
+                  Шея и декольте
+                </button>
+              </li>
+              <li><button class="btn-reset btn-hover-brown">Тело</button></li>
+              <li><button class="btn-reset btn-hover-brown">Волосы</button></li>
+              <li>
+                <button class="btn-reset btn-hover-brown">Руки и стопы</button>
+              </li>
+            </ul>
+
+            <div class="concerns__slider swiper">
+              <div class="concerns__cards swiper-wrapper">
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/oval.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Овал лица стал менее чётким</h3>
+                  <p>Брыли, «поплывший» контур</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/firmness.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Кожа потеряла упругость</h3>
+                  <p>Меньше плотности и тонуса</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/wrinkles.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Морщины стали заметнее</h3>
+                  <p>Мимические и возрастные</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/chin.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Второй подбородок</h3>
+                  <p>Контур шеи и подбородка</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/dryness.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Сухость и тусклость</h3>
+                  <p>Хочется сияния и увлажнения</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/pigmentation.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Пигментные пятна</h3>
+                  <p>Неровный тон кожи</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/tired-face.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Лицо выглядит уставшим</h3>
+                  <p>Отёки, нет свежести</p>
+                </a>
+                <a class="swiper-slide" href="#approach">
+                  <div>
+                    <img src="img/main/neck.webp" alt="" />
+                    <img src="img/icons/problem-arrow.svg" alt="" />
+                  </div>
+                  <h3>Шея и зона декольте</h3>
+                  <p>Морщины, упругость кожи</p>
+                </a>
+              </div>
+              <div class="concerns__pagination swiper-pagination"></div>
+            </div>
+            <div class="concerns__help">
+              <div>
+                <h3>Не нашли свою ситуацию?</h3>
+                <p>Опишите её врачу на<wbr /> консультации — он разберётся.</p>
+              </div>
+              <button class="concerns__btn btn-reset btn-brown" type="button">
+                Записаться на консультацию
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="approach" id="approach">
+          <div class="container">
+            <picture>
+              <source
+                media="(max-width: 576px)"
+                srcset="img/main/consultation-mobile.webp"
+              />
+              <img src="img/main/consultation.webp" alt="" />
+            </picture>
+            <div class="approach__info">
+              <h2>Сначала — разговор. Потом — только то, что нужно.</h2>
+              <p>
+                В «Аэлите» нет одинаковых программ для всех. Врач сначала
+                разберётся, что происходит с вашей кожей и чего хочется именно
+                вам, — и только потом предложит решение.
+              </p>
+              <ol>
+                <li>
+                  <div>
+                    <h3>Знакомимся</h3>
+                    <p>
+                      Спрашиваем, что беспокоит, какой был опыт ухода и процедур
+                      и чего вы точно не хотите.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Смотрим кожу</h3>
+                    <p>
+                      Врач оценивает состояние кожи, тонус, особенности лица и
+                      возможные противопоказания.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Предлагаем план</h3>
+                    <p>
+                      Объясняем 2–3 варианта — от домашнего ухода до процедур —
+                      с ценой и сроками. Решение остаётся за вами.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Сопровождаем</h3>
+                    <p>
+                      Наблюдаем за результатом, корректируем уход и
+                      подсказываем, когда нужна поддерживающая процедура.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <button class="approach__btn btn-brown btn-reset">
+                Записаться на консультацию
+              </button>
+              <a href="#">Как проходит консультация →</a>
+            </div>
+          </div>
+        </section>
+        <section class="directions" id="directions">
+          <div class="container">
+            <div class="directions__intro">
+              <h2>Забота о себе — в одном месте</h2>
+              <p>
+                Косметология лица, массаж и SPA, волосы, маникюр и подология. Не
+                придётся искать разных мастеров по городу.
+              </p>
+              <a href="#">Все услуги и цены →</a>
+            </div>
+            <div class="directions__slider swiper">
+              <div class="directions__cards swiper-wrapper">
+                <a
+                  class="directions__featured swiper-slide"
+                  href="#"
+                  id="cosmetology"
+                >
+                  <picture>
+                    <source
+                      media="(max-width: 576px)"
+                      srcset="img/main/cosmetology-mobile.webp"
+                    />
+                    <img src="img/main/cosmetology.webp" alt="" />
+                  </picture>
+                  <div>
+                    <h3>
+                      Косметология лица<img src="img/icons/direction-arrow.svg" alt="" />
+                    </h3>
+                    <p>
+                      Уход, аппаратные и инъекционные методы. Подбирает врач.
+                    </p>
+                    <p>
+                      SMAS-лифтинг, RF-лифтинг, биоревитализация, массаж лица
+                    </p>
+                  </div>
+                </a>
+                <a class="swiper-slide" href="#" id="spa">
+                  <img src="img/main/spa.webp" alt="" />
+                  <div>
+                    <h3>
+                      Массаж и SPA<img src="img/icons/direction-arrow.svg" alt="" />
+                    </h3>
+                    <p>Снять напряжение и восстановить силы</p>
+                  </div>
+                </a>
+                <a class="swiper-slide" href="#" id="body">
+                  <img src="img/main/body.webp" alt="" />
+                  <div>
+                    <h3>
+                      Коррекция фигуры<img src="img/icons/direction-arrow.svg" alt="" />
+                    </h3>
+                    <p>Тонус кожи и контур тела</p>
+                  </div>
+                </a>
+                <a class="swiper-slide" href="#" id="hair">
+                  <img src="img/main/hair.webp" alt="" />
+                  <div>
+                    <h3>
+                      Волосы<img src="img/icons/direction-arrow.svg" alt="" />
+                    </h3>
+                    <p>Стрижки, окрашивание и уход</p>
+                  </div>
+                </a>
+                <a class="swiper-slide" href="#" id="nails">
+                  <img src="img/main/nails.webp" alt="" />
+                  <div>
+                    <h3>
+                      Руки и стопы<img src="img/icons/direction-arrow.svg" alt="" />
+                    </h3>
+                    <p>Маникюр, педикюр, подология</p>
+                  </div>
+                </a>
+              </div>
+              <div class="directions__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+        <section class="trust" id="about">
+          <div class="container">
+            <div class="trust__years">
+              <h2><span>30</span> лет нам доверяют свою кожу</h2>
+              <a href="#">Подробнее о клинике →</a>
+            </div>
+            <div class="trust__cards">
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M8 1.99902V5.99934M16 1.99902V5.99934M3 9.99966H21M8 14H8.01M12 14H12.01M16 14H16.01M8 18.0003H8.01M12 18.0003H12.01M16 18.0003H16.01M5 3.99918H19C20.1046 3.99918 21 4.89469 21 5.99934V20.0005C21 21.1051 20.1046 22.0006 19 22.0006H5C3.89543 22.0006 3 21.1051 3 20.0005V5.99934C3 4.89469 3.89543 3.99918 5 3.99918Z"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>С 1996 года</h3>
+                <p>
+                  Почти три десятилетия в Омске. Методы менялись — неизменным
+                  осталось одно: естественный результат.
+                </p>
+              </div>
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10.9997 1.99902V2.99907M10.9997 2.99907V3.99911M10.9997 2.99907H11.9998C12.5303 2.99907 13.039 3.20979 13.4141 3.58488C13.7893 3.95996 14 4.46869 14 4.99915V8.99932C14 10.5907 13.3678 12.1169 12.2425 13.2421C11.1172 14.3674 9.59093 14.9996 7.9995 14.9996M4.99926 1.99902V2.99907M4.99926 2.99907V3.99911M4.99926 2.99907H3.99918C3.46871 2.99907 2.95996 3.20979 2.58486 3.58488C2.20975 3.95996 1.99902 4.46869 1.99902 4.99915V8.99932C1.99902 10.5907 2.63121 12.1169 3.75652 13.2421C4.88183 14.3674 6.40808 14.9996 7.9995 14.9996M7.9995 14.9996C7.9995 16.5909 8.6317 18.1171 9.757 19.2424C10.8823 20.3677 12.4086 20.9998 14 20.9998C15.5914 20.9998 17.1177 20.3677 18.243 19.2424C19.3683 18.1171 20.0005 16.5909 20.0005 14.9996V11.9994M20.0005 11.9994C21.1051 11.9994 22.0006 11.104 22.0006 9.99936C22.0006 8.89474 21.1051 7.99928 20.0005 7.99928C18.8958 7.99928 18.0003 8.89474 18.0003 9.99936C18.0003 11.104 18.8958 11.9994 20.0005 11.9994Z"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Врачебный подход</h3>
+                <p>
+                  Медицинские процедуры проводят врачи-косметологи. Перед
+                  процедурой — осмотр и вопросы о здоровье.
+                </p>
+              </div>
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 7V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H7M17 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V7M21 17V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H17M7 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V17M7 12H17"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Разное оборудование</h3>
+                <p>
+                  Doublo, INUS, Palomar ICON, SmartXide CO2 — метод подбирается
+                  под вашу кожу, а не под единственный аппарат.
+                </p>
+              </div>
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="18"
+                    height="22"
+                    viewBox="0 0 18 22"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12.7488 2.75016H14.7486C15.279 2.75016 15.7876 2.96089 16.1627 3.33599C16.5377 3.7111 16.7484 4.21984 16.7484 4.75032V18.7514C16.7484 19.2819 16.5377 19.7907 16.1627 20.1658C15.7876 20.5409 15.279 20.7516 14.7486 20.7516H2.7498C2.21942 20.7516 1.71076 20.5409 1.33573 20.1658C0.960693 19.7907 0.75 19.2819 0.75 18.7514V4.75032C0.75 4.21984 0.960693 3.7111 1.33573 3.33599C1.71076 2.96089 2.21942 2.75016 2.7498 2.75016H4.7496M8.7492 9.75072H12.7488M8.7492 14.7511H12.7488M4.7496 9.75072H4.7596M4.7496 14.7511H4.7596M5.7495 0.75H11.7489C12.3011 0.75 12.7488 1.19775 12.7488 1.75008V3.75024C12.7488 4.30257 12.3011 4.75032 11.7489 4.75032H5.7495C5.19727 4.75032 4.7496 4.30257 4.7496 3.75024V1.75008C4.7496 1.19775 5.19727 0.75 5.7495 0.75Z"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Индивидуальный план</h3>
+                <p>
+                  Мы не продаём готовые пакеты. После консультации вы знаете,
+                  что, зачем и за сколько.
+                </p>
+              </div>
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="22"
+                    height="19"
+                    viewBox="0 0 22 19"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M0.75 6.26621C0.75002 5.1534 1.08762 4.06677 1.71821 3.14984C2.3488 2.23291 3.24271 1.52882 4.28188 1.13056C5.32105 0.732294 6.4566 0.658597 7.53853 0.919199C8.62047 1.1798 9.5979 1.76244 10.3417 2.59017C10.3941 2.64619 10.4575 2.69084 10.5278 2.72137C10.5982 2.7519 10.6741 2.76766 10.7508 2.76766C10.8275 2.76766 10.9033 2.7519 10.9737 2.72137C11.0441 2.69084 11.1074 2.64619 11.1598 2.59017C11.9013 1.75706 12.879 1.16953 13.9626 0.905756C15.0463 0.641988 16.1847 0.7145 17.2261 1.11364C18.2676 1.51278 19.1628 2.21962 19.7926 3.14008C20.4224 4.06054 20.7569 5.15096 20.7515 6.26621C20.7515 8.55623 19.2514 10.2662 17.7513 11.7663L12.2589 17.0793C12.0725 17.2933 11.8428 17.4652 11.5849 17.5836C11.327 17.702 11.0468 17.7642 10.7631 17.766C10.4793 17.7678 10.1984 17.7092 9.93899 17.594C9.67961 17.4789 9.4477 17.3099 9.25865 17.0983L3.75023 11.7663C2.25012 10.2662 0.75 8.56623 0.75 6.26621Z"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Бережно к внешности</h3>
+                <p>
+                  Наша задача — чтобы вы выглядели отдохнувшей, а окружающие не
+                  гадали, что вы сделали.
+                </p>
+              </div>
+              <div class="trust__card">
+                <div>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M1.99903 11.9996C1.99855 12.1909 2.05295 12.3783 2.15575 12.5396C2.25856 12.7009 2.40547 12.8293 2.57907 12.9096L11.1797 16.8198C11.4389 16.9372 11.7202 16.9979 12.0047 16.9979C12.2893 16.9979 12.5706 16.9372 12.8298 16.8198L21.4104 12.9196C21.5874 12.8401 21.7375 12.7107 21.8422 12.5473C21.947 12.384 22.002 12.1937 22.0004 11.9996M1.99903 16.9999C1.99855 17.1911 2.05295 17.3785 2.15575 17.5398C2.25856 17.7011 2.40547 17.8296 2.57907 17.9099L11.1797 21.8201C11.4389 21.9375 11.7202 21.9982 12.0047 21.9982C12.2893 21.9982 12.5706 21.9375 12.8298 21.8201L21.4104 17.9199C21.5874 17.8403 21.7375 17.711 21.8422 17.5476C21.947 17.3843 22.002 17.1939 22.0004 16.9999M12.8302 2.17939C12.5697 2.06053 12.2866 1.99902 12.0002 1.99902C11.7138 1.99902 11.4307 2.06053 11.1701 2.17939L2.59952 6.07961C2.42205 6.15786 2.27117 6.28602 2.16525 6.44849C2.05933 6.61095 2.00293 6.80071 2.00293 6.99466C2.00293 7.18861 2.05933 7.37837 2.16525 7.54083C2.27117 7.7033 2.42205 7.83146 2.59952 7.90971L11.1801 11.8199C11.4407 11.9388 11.7238 12.0003 12.0102 12.0003C12.2966 12.0003 12.5797 11.9388 12.8402 11.8199L21.4208 7.91971C21.5983 7.84146 21.7492 7.7133 21.8551 7.55083C21.961 7.38837 22.0174 7.19861 22.0174 7.00466C22.0174 6.81071 21.961 6.62095 21.8551 6.45849C21.7492 6.29602 21.5983 6.16786 21.4208 6.08961L12.8302 2.17939Z"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Всё в одном месте</h3>
+                <p>
+                  Кожа, тело, волосы, руки и стопы. Специалисты разных
+                  направлений работают рядом.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="doctors" id="doctors">
+          <div class="container">
+            <div class="doctors__intro">
+              <h2>Врачи, которым доверяют</h2>
+              <p>
+                Познакомьтесь с врачами до визита: у каждого — своя
+                специализация и годы практики.
+              </p>
+              <a href="specialists.html">Все специалисты →</a>
+            </div>
+            <div class="doctors__slider swiper">
+              <div class="doctors__cards swiper-wrapper">
+                <div class="doctors__card swiper-slide">
+                  <img src="img/main/dizer.webp" alt="" />
+                  <div class="doctors__card-inner">
+                    <h3>Ольга Григорьевна<br />Дизер</h3>
+                    <div>
+                      <p>Главный врач, врач-косметолог</p>
+                      <ul>
+                        <li>&lt;специализация&gt; (TODO)</li>
+                        <li>&lt;Опыт — лет&gt; (TODO)</li>
+                      </ul>
+                      <button class="doctors__btn btn-brown btn-reset">
+                        Записаться
+                      </button>
+                      <a href="spec-prof.html">О враче →</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctors__card swiper-slide">
+                  <img src="img/main/ivchenko.webp" alt="" />
+                  <div class="doctors__card-inner">
+                    <h3>Наталья Александровна Ивченко</h3>
+                    <div>
+                      <p>Врач-косметолог</p>
+                      <ul>
+                        <li>&lt;специализация&gt; (TODO)</li>
+                        <li>&lt;Опыт — лет&gt; (TODO)</li>
+                      </ul>
+                      <button class="doctors__btn btn-brown btn-reset">
+                        Записаться
+                      </button>
+                      <a href="#">О враче →</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctors__card swiper-slide">
+                  <img src="img/main/kazakova.webp" alt="" />
+                  <div class="doctors__card-inner">
+                    <h3>Татьяна Геннадиевна Казакова</h3>
+                    <div>
+                      <p>Врач-косметолог</p>
+                      <ul>
+                        <li>&lt;специализация&gt; (TODO)</li>
+                        <li>&lt;Опыт — лет&gt; (TODO)</li>
+                      </ul>
+                      <button class="doctors__btn btn-brown btn-reset">
+                        Записаться
+                      </button>
+                      <a href="#">О враче →</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="doctors__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+        <section class="reviews" id="reviews">
+          <div class="container">
+            <div class="reviews__intro">
+              <h2>Что говорят наши клиентки</h2>
+              <p>
+                Мы показываем отзывы с независимых площадок — их нельзя
+                отредактировать.
+              </p>
+              <a href="#">Все отзывы →</a>
+            </div>
+            <div class="reviews__ratings">
+              <a href="#">
+                <span>4,9</span>
+                <div>
+                  <span class="reviews__stars">★★★★★</span>
+                  <img src="img/main/yandex.png" alt="" />
+                  <span>2 365 отзывов</span>
+                  <span class="visually-hidden">Яндекс Карты</span>
+                </div>
+              </a>
+              <a href="#">
+                <span>4,8</span>
+                <div>
+                  <span class="reviews__stars">★★★★★</span>
+                  <img src="img/main/2gis.png" alt="" />
+                  <span>5 648 отзывов</span>
+                  <span class="visually-hidden">2ГИС</span>
+                </div>
+              </a>
+            </div>
+            <div class="reviews__slider swiper">
+              <div class="reviews__cards swiper-wrapper">
+                <div class="reviews__card swiper-slide">
+                  <h3>Анастасия</h3>
+                  <span class="reviews__stars">★★★★★</span>
+                  <p>
+                    Здесь будет реальный отзыв с<wbr /> Яндекс Карт или 2ГИС:
+                    2–4 предложения о процедуре, специалисте и ощущениях. Отзывы
+                    не придумываем и не редактируем по смыслу.
+                  </p>
+                  <span>Уход за лицом</span>
+                  <span>09.11.2026 · Яндекс Карты</span>
+                </div>
+                <div class="reviews__card swiper-slide">
+                  <h3>Мария</h3>
+                  <span class="reviews__stars">★★★★★</span>
+                  <p>
+                    Здесь будет реальный отзыв с<wbr /> Яндекс Карт или 2ГИС:
+                    2–4 предложения о процедуре, специалисте и ощущениях. Отзывы
+                    не придумываем и не редактируем по смыслу.
+                  </p>
+                  <span>SMAS-лифтинг</span>
+                  <span>09.11.2026 · Яндекс Карты</span>
+                </div>
+                <div class="reviews__card swiper-slide">
+                  <h3>Виктория</h3>
+                  <span class="reviews__stars">★★★★★</span>
+                  <p>
+                    Здесь будет реальный отзыв с<wbr /> Яндекс Карт или 2ГИС:
+                    2–4 предложения о процедуре, специалисте и ощущениях. Отзывы
+                    не придумываем и не редактируем по смыслу.
+                  </p>
+                  <span>Массаж</span>
+                  <span>09.11.2026 · Яндекс Карты</span>
+                </div>
+              </div>
+              <div class="reviews__pagination swiper-pagination"></div>
+            </div>
+
+            <div class="reviews__note">
+              <p>
+                Фото «до и после» появятся в этом блоке только после письменного
+                согласия клиенток и юридической проверки. Формат: одинаковый
+                свет и ракурс, без ретуши, подпись «Результат индивидуален».
+              </p>
+              <button class="reviews__btn btn-brown btn-reset">
+                Записаться на консультацию
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="atmosphere" id="atmosphere">
+          <div class="container">
+            <div class="atmosphere__intro">
+              <h2>Место, где можно выдохнуть</h2>
+              <p>
+                Светлые кабинеты, тёплые материалы и тишина. Здесь не торопят —
+                ни на консультации, ни на процедуре.
+              </p>
+            </div>
+            <div class="atmosphere__photos">
+              <img src="img/main/interior.webp" alt="" />
+              <div>
+                <img src="img/main/interior-2.webp" alt="" />
+                <img src="img/main/interior-3.webp" alt="" />
+                <img src="img/main/interior-4.webp" alt="" />
+                <img src="img/main/interior-5.webp" alt="" />
+              </div>
+            </div>
+            <ul class="atmosphere__benefits">
+              <li>
+                <svg
+                  width="18"
+                  height="22"
+                  viewBox="0 0 18 22"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.7495 10.7503L7.7493 12.7504L11.7489 8.75026M16.7484 11.7508C16.7484 16.751 13.2487 19.2511 9.08917 20.7011C8.87135 20.7749 8.63475 20.7714 8.41923 20.6911C4.24965 19.2511 0.75 16.751 0.75 11.7508V4.75058C0.75 4.48535 0.855346 4.23099 1.04286 4.04345C1.23038 3.85591 1.48471 3.75055 1.7499 3.75055C3.7497 3.75055 6.24945 2.55051 7.98928 1.03046C8.20111 0.849452 8.47058 0.75 8.7492 0.75C9.02782 0.75 9.29729 0.849452 9.50912 1.03046C11.2589 2.56051 13.7487 3.75055 15.7485 3.75055C16.0137 3.75055 16.268 3.85591 16.4555 4.04345C16.6431 4.23099 16.7484 4.48535 16.7484 4.75058V11.7508Z"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke="#7B695F"
+                  />
+                </svg>
+                <div>
+                  <h3>Стерильность</h3>
+                  <p>Одноразовые расходные материалы (подтвердить)</p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  width="22"
+                  height="21"
+                  viewBox="0 0 22 21"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.75072 18.1878H4.75032M9.75072 18.1878V18.9071C9.75076 19.059 9.78541 19.2089 9.85203 19.3454C9.91866 19.4819 10.0155 19.6014 10.1352 19.6949C10.255 19.7884 10.3944 19.8534 10.543 19.885C10.6916 19.9165 10.8454 19.9138 10.9928 19.8771L17.7514 18.188M9.75072 18.1878V2.74974C9.75092 2.44591 9.82034 2.14513 9.95371 1.87213C10.0871 1.59914 10.2809 1.36012 10.5204 1.17322C10.76 0.986315 11.039 0.85644 11.3362 0.793452C11.6335 0.730465 11.9411 0.736021 12.2359 0.809698L16.2362 1.80972C16.669 1.91787 17.0531 2.16755 17.3276 2.51906C17.6021 2.87058 17.7513 3.30376 17.7514 3.74976V18.188M4.75032 18.1878H0.75M4.75032 18.1878V4.18757C4.75032 3.65712 4.96105 3.14841 5.33615 2.77333C5.71126 2.39825 6.22 2.18753 6.75048 2.18753H9.75072M17.7514 18.188L20.7516 18.1878M12.751 10.1877H12.761"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke="#7B695F"
+                  />
+                </svg>
+                <div>
+                  <h3>Отдельные кабинеты</h3>
+                  <p>Никто не помешает (подтвердить)</p>
+                </div>
+              </li>
+              <li>
+                <img src="img/icons/clock.svg" alt="" />
+                <div>
+                  <h3>Ежедневно с 9 до 21</h3>
+                  <p>Можно прийти после работы и в выходные</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="gifts" id="gifts">
+          <div class="container">
+            <div class="gifts__wrapp">
+              <div>
+                <h2>Забота, которую можно подарить</h2>
+                <p>
+                  Подарочный сертификат — на консультацию, уход или процедуру.
+                  Специалист поможет подобрать то, что подойдёт.
+                </p>
+                <button class="btn-reset gifts__btn btn-brown">
+                  Подарить сертификат
+                </button>
+                <img src="img/main/certificate.webp" alt="" />
+              </div>
+              <div>
+                <div>
+                  <svg
+                    width="44"
+                    height="44"
+                    viewBox="0 0 44 44"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 12.8327V20.166M22 12.8327C21.3368 10.0999 20.195 7.76443 18.7233 6.12928C17.2517 4.49413 15.5186 3.636 13.75 3.66682C12.5344 3.66682 11.3686 4.1497 10.5091 5.00924C9.64955 5.86879 9.16667 7.03458 9.16667 8.25015C9.16667 9.46573 9.64955 10.6315 10.5091 11.4911C11.3484 12.3304 12.4797 12.8105 13.6643 12.8327M22 12.8327C22.6632 10.0999 23.805 7.76443 25.2767 6.12928C26.7483 4.49413 28.4814 3.636 30.25 3.66682C31.4656 3.66682 32.6314 4.1497 33.4909 5.00924C34.3504 5.86879 34.8333 7.03458 34.8333 8.25015C34.8333 9.46573 34.3504 10.6315 33.4909 11.4911C32.6516 12.3304 31.5203 12.8105 30.3357 12.8327M22 12.8327H30.3357M22 12.8327H13.6643M22 20.166V38.4994M22 20.166H36.6667M22 20.166H7.33333M22 38.4994H33C33.9725 38.4994 34.9051 38.113 35.5927 37.4254C36.2804 36.7378 36.6667 35.8051 36.6667 34.8327V20.166M22 38.4994H11C10.0275 38.4994 9.09491 38.113 8.40727 37.4254C7.71964 36.7378 7.33333 35.8051 7.33333 34.8327V20.166M13.6643 12.8327C13.6928 12.8332 13.7214 12.8335 13.75 12.8335M13.6643 12.8327H7.33333C6.32081 12.8327 5.5 13.6535 5.5 14.666V18.3327C5.5 19.3452 6.32081 20.166 7.33333 20.166M30.3357 12.8327C30.3072 12.8332 30.2786 12.8335 30.25 12.8335M30.3357 12.8327H36.6667C37.6792 12.8327 38.5 13.6535 38.5 14.666V18.3327C38.5 19.3452 37.6792 20.166 36.6667 20.166"
+                      stroke-width="2.0625"
+                      stroke-linecap="round"
+                      stroke="#7B695F"
+                    />
+                  </svg>
+                </div>
+                <h3>Бонусная программа</h3>
+                <p>
+                  Копите бонусы за визиты и<br />
+                  оплачивайте ими следующие процедуры. Условия — уточнить у
+                  клиники.
+                </p>
+                <a href="#">Как работает программа →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="faq" id="faq">
+          <div class="container">
+            <div class="faq__wrapp">
+              <div class="faq__intro">
+                <h2>Частые вопросы</h2>
+                <p>
+                  Не нашли ответ? Позвоните:<br /><a href="#"
+                    >+7 (929) 360‑85‑60</a
+                  >
+                  или напишите в <a href="#">Telegram</a>.
+                </p>
+              </div>
+              <div>
+                <details class="faq__answ-que" name="faq" open>
+                  <summary class="faq__answ">
+                    Как понять, какая процедура мне нужна?
+                  </summary>
+                  <div>
+                    <p>
+                      Не нужно разбираться в названиях заранее. Достаточно
+                      рассказать врачу, что вас беспокоит. На консультации врач
+                      осмотрит кожу и объяснит, какие варианты подходят именно
+                      вам.
+                    </p>
+                  </div>
+                </details>
+                <details
+                  class="faq__answ-que"
+                  name="faq"
+                  id="consultation-question"
+                >
+                  <summary class="faq__answ">
+                    Нужно ли сначала записываться на консультацию?
+                  </summary>
+                  <div>
+                    <p>
+                      Если вы ещё не выбрали процедуру, начните с
+                      <a href="#booking">консультации</a>. Администратор ответит
+                      на вопросы и поможет выбрать удобное время.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq__answ-que" name="faq">
+                  <summary class="faq__answ">
+                    Как проходит первая консультация?
+                  </summary>
+                  <div>
+                    <p>
+                      Врач выслушает вас, осмотрит кожу и обсудит возможные
+                      варианты ухода.
+                      <a href="#approach">Посмотрите, как мы работаем</a>.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq__answ-que" name="faq">
+                  <summary class="faq__answ">
+                    Можно ли обойтись без инъекций?
+                  </summary>
+                  <div>
+                    <p>
+                      В академии есть уходовые и аппаратные процедуры.
+                      Подходящий вариант подберёт врач на консультации.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq__answ-que" name="faq">
+                  <summary class="faq__answ">Как узнать стоимость?</summary>
+                  <div>
+                    <p>
+                      Посмотрите
+                      <a href="#">услуги и цены</a> или уточните стоимость по
+                      телефону <a href="#">+7 (929) 360‑85‑60</a>.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq__answ-que" name="faq">
+                  <summary class="faq__answ">Есть ли противопоказания?</summary>
+                  <div>
+                    <p>
+                      Противопоказания зависят от процедуры и состояния
+                      здоровья. Их проверяет врач на консультации.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq__answ-que" name="faq">
+                  <summary class="faq__answ">
+                    Как подготовиться к процедуре?
+                  </summary>
+                  <div>
+                    <p>
+                      Уточните правила подготовки при записи. Они зависят от
+                      выбранной процедуры.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+        @include('partials/booking.html')
+        @include('partials/location.html')
+      </main>
+      @include('partials/footer.html', {"homePrefix": ""})
+    </div>
+  </body>
+</html>

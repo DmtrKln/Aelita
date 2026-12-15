@@ -1,0 +1,409 @@
+.specialists-page {
+  > section > .container {
+    max-width: 1280px;
+  }
+
+  > #booking,
+  > #contacts,
+  > #vacancies {
+    scroll-margin-top: 115px;
+  }
+
+  > .booking,
+  > .location {
+    padding: 120px 0;
+
+    @include tablet {
+      padding: 70px 0;
+    }
+  }
+
+  > .booking {
+    @include mobile {
+      padding: 50px 0;
+    }
+  }
+
+  .booking__intro > p {
+    color: var(--new-color);
+  }
+
+  .booking__intro > h2 > span {
+    display: block;
+
+    @include mobile {
+      display: inline;
+    }
+  }
+
+  > .location {
+    @include mobile {
+      padding: 60px 0;
+    }
+
+    .location__info {
+      justify-content: center;
+
+      @include small-tablet {
+        justify-content: flex-start;
+      }
+
+      > div > p:last-child {
+        margin-top: 0;
+
+        @include small-tablet {
+          margin-top: 8px;
+        }
+      }
+    }
+  }
+}
+
+.specialists {
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include mobile {
+      gap: 10px;
+    }
+
+    > h1 {
+      font-family: var(--font-family);
+      font-weight: 700;
+      font-size: 46px;
+      line-height: 120%;
+      letter-spacing: -1px;
+      color: var(--text-brown);
+
+      @include mobile {
+        font-size: 30px;
+      }
+    }
+
+    > p {
+      max-width: 800px;
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 32px;
+      letter-spacing: -0.04em;
+      color: #5a4a3f;
+
+      @include mobile {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: var(--button-brown);
+      }
+    }
+  }
+
+  &__cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 20px;
+    margin-top: 40px;
+
+    @include mobile {
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    > .doctor-card {
+      flex: 0 0 calc((100% - 40px) / 3);
+      min-width: 0;
+      border-radius: 20px 20px 28px 28px;
+      box-shadow:
+        0 1px 2px rgb(59 42 32 / 6%),
+        0 4px 16px rgb(59 42 32 / 6%);
+
+      @include tablet {
+        flex-basis: calc((100% - 20px) / 2);
+      }
+
+      @include mobile {
+        flex-basis: 100%;
+        border-radius: 28px;
+
+        &:nth-child(n + 6) {
+          display: none;
+        }
+      }
+
+      > img {
+        @include mobile {
+          aspect-ratio: 320 / 363;
+        }
+      }
+
+      > div {
+        @include mobile {
+          padding: 24px 28px 10px;
+        }
+      }
+
+      h3 {
+        @include mobile {
+          max-width: none;
+        }
+      }
+
+      > div > p {
+        @include mobile {
+          margin-top: 5px;
+          line-height: 28px;
+        }
+      }
+    }
+
+    .doctor-card__tags {
+      @include mobile {
+        margin-top: 10px;
+      }
+
+      > p {
+        &:first-child {
+          min-width: 156px;
+        }
+
+        &:last-child {
+          min-width: 130px;
+        }
+
+        @include mobile {
+          justify-content: flex-start;
+        }
+      }
+    }
+
+    .doctor-card__actions {
+      @include mobile {
+        gap: 8px;
+      }
+
+      > a {
+        @include mobile {
+          min-height: 48px;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+}
+
+.vacancies {
+  padding: 120px 0 106px;
+
+  @include tablet {
+    padding: 90px 0;
+  }
+
+  @include mobile {
+    padding: 60px 0;
+  }
+
+  &__wrapp {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @include mobile {
+      gap: 20px;
+    }
+  }
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include mobile {
+      gap: 10px;
+    }
+
+    > h2 {
+      font-family: var(--font-family);
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 48px;
+      letter-spacing: -1px;
+      color: var(--text-brown);
+
+      @include mobile {
+        max-width: 260px;
+        font-size: 30px;
+        line-height: 34px;
+      }
+    }
+
+    > p {
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 28px;
+      letter-spacing: -0.04em;
+      color: var(--text-brown);
+
+      @include mobile {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+  }
+
+  &__slider {
+    width: 100%;
+    min-width: 0;
+  }
+
+  &__wrapp-slider {
+    height: auto;
+
+    .vacancies__slider:not(.swiper-initialized) > & {
+      gap: 24px;
+
+      @include small-tablet {
+        flex-wrap: wrap;
+      }
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc((100% - 48px) / 3);
+    height: auto;
+    min-height: 358px;
+    gap: 20px;
+    padding: 28px 24px 24px;
+    border-radius: 24px;
+    background: var(--aelita-white);
+
+    @include small-tablet {
+      width: calc((100% - 24px) / 2);
+    }
+
+    @include mobile {
+      width: 100%;
+    }
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    h3 {
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: -0.04em;
+      color: var(--text-brown);
+    }
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: -0.04em;
+      color: var(--text-brown);
+
+      &:first-child {
+        font-size: 14px;
+        line-height: 22px;
+      }
+
+      &:last-child {
+        line-height: 21px;
+      }
+    }
+
+    > button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background-color: var(--new-color);
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 20px;
+      letter-spacing: -0.04em;
+      color: var(--button-brown);
+    }
+  }
+
+  &__resume {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 21px 32px;
+    border-radius: 16px;
+    background: var(--aelita-milk);
+
+    @include mobile {
+      flex-direction: column;
+      align-items: stretch;
+      margin-top: 10px;
+      padding-bottom: 20px;
+    }
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    h3 {
+      font-family: var(--font-family);
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 28px;
+      letter-spacing: -1px;
+      color: var(--text-brown);
+
+      @include mobile {
+        max-width: 210px;
+      }
+    }
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 22px;
+      letter-spacing: -0.04em;
+      color: var(--text-brown);
+    }
+
+    > button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 349px;
+      min-height: 48px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 20px;
+      letter-spacing: -0.04em;
+      color: var(--aelita-white);
+
+      @include mobile {
+        max-width: none;
+        font-size: 16px;
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+// базовые подключения
+@import "vars";
+@import "mixins";
+@import "fonts";
+@import "settings";
+
+// подключения компонентов страницы
+@import "components/header";
+@import "components/footer";
+@import "components/modal";
+@import "components/main-page";
+@import "components/not-found";
+@import "components/spec-prof";
+@import "components/doctor-card";
+@import "components/specialists";
+@import "components/contacts-page";

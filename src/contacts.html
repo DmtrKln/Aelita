@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru" class="page">
+  @include('partials/head.html')
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main contacts-page" id="top">
+        <section class="contacts">
+          <div class="container">
+            <nav class="breadcrumbs">
+              <a href="index.html">Главная</a>
+              <p class="arrow">›</p>
+              <p class="current-page">Контакты</p>
+            </nav>
+            <h1>Контакты</h1>
+            <div class="contacts__wrapp">
+              <div class="contacts__card">
+                <div class="contacts__item">
+                  <img src="img/contacts/pin.png" alt="" />
+                  <div>
+                    <p>Омск, ул. Лермонтова, 43</p>
+                    <p>Ориентир, вход, этаж — <span>уточнить</span></p>
+                  </div>
+                </div>
+                <div class="contacts__item">
+                  <img src="img/contacts/phone.png" alt="" />
+                  <div>
+                    <a href="tel:+79293608560">+7 (929) 360‑85‑60</a>
+                    <p>Запись и вопросы</p>
+                  </div>
+                </div>
+                <div class="contacts__item">
+                  <img src="img/contacts/clock.png" alt="" />
+                  <div>
+                    <p>Ежедневно с 9:00 до 21:00</p>
+                    <p>Без перерывов и выходных</p>
+                  </div>
+                </div>
+                <div class="contacts__item">
+                  <img src="img/contacts/chat.png" alt="" />
+                  <div>
+                    <p>Мессенджеры</p>
+                    <div class="contacts__messengers">
+                      <a href="#">Telegram</a>
+                      <a href="#">MAX</a>
+                      <a href="#">ВКонтакте</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="contacts__item contacts__email">
+                  <img src="img/contacts/document.png" alt="" />
+                  <div>
+                    <p>Электронная почта</p>
+                    <p>
+                      <span>test25@mail.ru</span> для вопросов, обращений и
+                      требований
+                    </p>
+                  </div>
+                </div>
+                <div class="contacts__btns">
+                  <a class="btn-brown" href="#map">
+                    <img src="img/contacts/navigation.png" alt="" />
+                    Построить маршрут
+                  </a>
+                  <a class="btn-hover-light" href="tel:+79293608560">
+                    <img src="img/contacts/call.png" alt="" />
+                    Позвонить
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="location__map contacts__map"
+                id="map"
+                data-interactive-map
+              >
+                @include('partials/map.html')
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contacts-route">
+          <div class="container">
+            <h2>Как добраться</h2>
+            <div class="contacts-route__wrapp">
+              <div class="contacts-route__card">
+                <img src="img/contacts/entrance.png" alt="" />
+                <h3>Вход</h3>
+                <p>Вход со двора, 2-й этаж. Над дверью вывеска «Аэлита».</p>
+              </div>
+              <div class="contacts-route__card">
+                <div><img src="img/contacts/bus.png" alt="" /></div>
+                <h3>Общественный транспорт</h3>
+                <p>
+                  Ближайшая остановка — <span>название - минут</span> пешком
+                </p>
+              </div>
+              <div class="contacts-route__card">
+                <div><img src="img/contacts/car.png" alt="" /></div>
+                <h3>На автомобиле</h3>
+                <p>Парковка — <span>бесплатная</span></p>
+                <p>
+                  Парковка у здания на Лермонтова, 43. С обратной стороны здания
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contacts-question" id="booking">
+          <div class="container">
+            <div class="contacts-question__info">
+              <h2>Задать вопрос</h2>
+              <p>
+                Оставьте телефон — администратор перезвонит и<wbr /> ответит.
+                Если удобнее переписываться, выберите Telegram или MAX.
+              </p>
+              <div class="contacts-question__details">
+                <h3>Реквизиты</h3>
+                <div>
+                  <div>
+                    <p>Организация</p>
+                    <p><span>ООО «Медцентр Пример»</span></p>
+                  </div>
+                  <div>
+                    <p>ИНН</p>
+                    <p><span>7700000000</span></p>
+                  </div>
+                  <div>
+                    <p>ОГРН</p>
+                    <p><span>1267700000000</span></p>
+                  </div>
+                  <div>
+                    <p>Юридический адрес</p>
+                    <p><span>г. Москва, ул. Примерная, д. 10</span></p>
+                  </div>
+                  <div>
+                    <p>Медицинская лицензия</p>
+                    <div>
+                      <p>№ Л000-00000 от 15.01.2025, ДЗМ</p>
+                      <a href="#">Посмотреть</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            @include('partials/booking-form.html')
+          </div>
+        </section>
+      </main>
+      @include('partials/footer.html', {"profile": true, "homePrefix":
+      "index.html"})
+    </div>
+  </body>
+</html>

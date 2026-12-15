@@ -1,0 +1,131 @@
+.header:has(+ main .not-found) {
+  margin-top: 20px;
+
+  @include tablet {
+    margin: 0;
+  }
+}
+.not-found {
+  padding: 172px 0 90px 0;
+  background: var(--light-grey);
+
+  @include mobile {
+    padding: 96px 0 60px 0;
+  }
+
+  img {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    aspect-ratio: 380 / 380;
+
+    @include mobile {
+      aspect-ratio: 240 / 240;
+      top: 0;
+    }
+  }
+
+  &__wrapp {
+    position: relative;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 32px;
+    padding: 80px;
+
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.05);
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 32px;
+    max-width: 1200px;
+
+    @include mobile {
+      padding: 24px;
+      gap: 24px;
+    }
+
+    h1 {
+      font-family: var(--second-family);
+      font-weight: 700;
+      font-size: 180px;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: var(--dark-blue);
+
+      @include small-tablet {
+        font-size: 140px;
+      }
+      @include mobile {
+        font-size: 120px;
+      }
+    }
+
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+      width: fit-content;
+      gap: 12px;
+      padding: 16px 36px;
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 18px;
+      color: #fff;
+      transition: 0.3s all ease;
+
+      box-shadow: 0 6px 16px 0 rgba(24, 101, 155, 0.24);
+      background: var(--medium-blue);
+      border-radius: 100px;
+
+      &:hover {
+        background-color: var(--dark-blue);
+      }
+
+      @include mobile {
+        font-size: 15px;
+        padding: 14px;
+        width: 100%;
+      }
+    }
+  }
+
+  &__desc {
+    display: flex;
+    flex-direction: column;
+    max-width: 680px;
+    gap: 16px;
+
+    @include mobile {
+      font-size: 12px;
+    }
+
+    h2 {
+      font-family: var(--second-family);
+      font-weight: 700;
+      font-size: 36px;
+      text-align: center;
+      color: var(--dark-blue);
+
+      @include mobile {
+        font-size: 22px;
+      }
+    }
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 160%;
+      text-align: center;
+      color: #7e868d;
+
+      @include mobile {
+        font-size: 14px;
+      }
+    }
+  }
+}

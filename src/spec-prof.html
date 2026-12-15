@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru" class="page">
+  @include('partials/head.html')
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main spec-page">
+        <section class="spec">
+          <div class="container">
+            <nav class="breadcrumbs">
+              <a href="index.html">Главная</a>
+              <p class="arrow">›</p>
+              <a href="specialists.html">Специалисты</a>
+              <p class="arrow">›</p>
+              <p class="current-page">
+                Ольга Григорьевна Дизер
+              </p>
+            </nav>
+            <div class="spec__wrapp">
+              <img src="img/main/spec.png" alt="" />
+              <div class="spec__right">
+                <div class="spec__intro">
+                  <p class="spec__badge">Главный врач-косметолог</p>
+                  <h1>Ольга Григорьевна Дизер</h1>
+                  <p class="spec__desc">
+                    Главный врач Академии красоты «Аэлита»
+                  </p>
+                  <div class="spec__qual">
+                    <p>Врач-косметолог</p>
+                    <p>Врач-косметолог</p>
+                    <p>Опыт <span>12 лет</span></p>
+                  </div>
+                </div>
+                <p class="spec__quote">
+                  Цитата врача о подходе — 1–2 предложения, согласует врач
+                </p>
+                <div class="spec__btns">
+                  <button class="btn-brown btn-reset">
+                    Записаться к Ольге Григорьевне
+                  </button>
+                  <a href="tel:+79293608560">
+                    <svg
+                      width="19"
+                      height="19"
+                      viewBox="0 0 19 19"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.3208 13.146V15.646C17.322 15.8796 17.2741 16.1109 17.1801 16.3247C17.0861 16.5386 16.9482 16.7304 16.7753 16.8876C16.6024 17.0447 16.3985 17.1638 16.1766 17.237C15.9547 17.3102 15.72 17.336 15.4875 17.3126C12.9298 17.0223 10.4755 16.1376 8.32085 14.7293C6.30737 13.4498 4.60029 11.7428 3.32085 9.72929C1.9125 7.57462 1.02781 5.12032 0.737513 2.56263C0.714147 2.33017 0.739915 2.09539 0.813146 1.87353C0.886376 1.65167 1.00543 1.44769 1.16259 1.27482C1.31975 1.10194 1.51149 0.964044 1.72539 0.870063C1.93929 0.776083 2.17055 0.728122 2.40418 0.729294H4.90418C5.30612 0.72475 5.69616 0.865622 6.00243 1.12596C6.30871 1.38629 6.51058 1.74854 6.57085 2.14596C6.65418 2.89596 6.90418 3.64596 7.15418 4.39596C7.2594 4.69696 7.27608 5.02182 7.20222 5.332C7.12837 5.64219 6.96709 5.92468 6.73751 6.14596L5.65418 7.22929C6.84048 9.31558 8.56789 11.043 10.6542 12.2293L11.7375 11.146C11.9678 10.9305 12.2545 10.7849 12.5642 10.7259C12.874 10.6669 13.1942 10.6969 13.4875 10.8126C14.2375 11.0626 14.9875 11.3126 15.7375 11.396C16.1349 11.4562 16.4972 11.6581 16.7575 11.9644C17.0179 12.2706 17.1587 12.6607 17.1542 13.0626L17.3208 13.146Z"
+                        stroke-width="1.45833"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                    <span>Позвонить</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="data">
+          <div class="container">
+            <div class="data__wrapp">
+              <div class="data__left">
+                <h2>Образование и<wbr /> квалификация</h2>
+                <div class="data__list">
+                  <div class="data__item">
+                    <h4>Высшее образование</h4>
+                    <p>Омгту</p>
+                  </div>
+                  <div class="data__item">
+                    <h4>Ординатура / переподготовка</h4>
+                    <p>учреждение, год, специальность</p>
+                  </div>
+                  <div class="data__item">
+                    <h4>Сертификат / аккредитация</h4>
+                    <p>специальность, номер, срок действия</p>
+                  </div>
+                  <div class="data__item">
+                    <h4>Повышение квалификации</h4>
+                    <p>курсы, годы</p>
+                  </div>
+                  <div class="data__item">
+                    <h4>Стаж</h4>
+                    <p>12 лет</p>
+                  </div>
+                </div>
+                <p>
+                  Сведения о медицинских работниках размещаются по требованию
+                  Правил оказания платных медицинских услуг (ПП РФ № 659).
+                </p>
+              </div>
+              <div class="data__right">
+                <h3>Дни приёма</h3>
+                <div class="data__week" tabindex="0">
+                  <div class="data__day">
+                    <p>Пн</p>
+                    <p>часы</p>
+                  </div>
+                  <div class="data__day">
+                    <p>Вт</p>
+                    <p>часы</p>
+                  </div>
+                  <div class="data__day data__day--closed">
+                    <p>Ср</p>
+                    <p>—</p>
+                  </div>
+                  <div class="data__day">
+                    <p>Чт</p>
+                    <p>часы</p>
+                  </div>
+                  <div class="data__day">
+                    <p>Пт</p>
+                    <p>часы</p>
+                  </div>
+                  <div class="data__day data__day--closed">
+                    <p>Сб</p>
+                    <p>—</p>
+                  </div>
+                  <div class="data__day data__day--closed">
+                    <p>Вс</p>
+                    <p>—</p>
+                  </div>
+                </div>
+                <p class="data__desc">
+                  Свободное время уточнит администратор. Расписание может<br />
+                  меняться — актуальное обновляется в системе записи.
+                </p>
+                <div class="data__how-help">
+                  <h4>С чем помогает</h4>
+                  <div class="data__how-help-item">
+                    <p>Овал лица</p>
+                    <p>Упругость кожи</p>
+                    <p>Морщины</p>
+                    <p>Пигментация</p>
+                    <p>Сухость кожи</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="spec-procedures">
+          <div class="container">
+            <div class="spec-procedures__intro">
+              <h2>Проводит процедуры</h2>
+              <a class="spec-more" href="#"
+                >Все цены <span>→</span></a
+              >
+            </div>
+            <div class="spec-procedures__slider spec-slider swiper">
+              <div class="swiper-wrapper">
+                <a class="spec-procedures__card swiper-slide" href="#">
+                  <h3>Биоревитализация</h3>
+                  <p>Глубокое увлажнение кожи изнутри</p>
+                  <div>
+                    <p>от <span>1200</span> ₽</p>
+                    <span>О процедуре</span>
+                  </div>
+                </a>
+                <a class="spec-procedures__card swiper-slide" href="#">
+                  <h3>Биоревитализация</h3>
+                  <p>Глубокое увлажнение кожи изнутри</p>
+                  <div>
+                    <p>от <span>1200</span> ₽</p>
+                    <span>О процедуре</span>
+                  </div>
+                </a>
+                <a class="spec-procedures__card swiper-slide" href="#">
+                  <h3>Биоревитализация</h3>
+                  <p>Глубокое увлажнение кожи изнутри</p>
+                  <div>
+                    <p>от <span>1200</span> ₽</p>
+                    <span>О процедуре</span>
+                  </div>
+                </a>
+              </div>
+              <div class="spec-slider__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spec-reviews">
+          <div class="container">
+            <div class="spec-reviews__intro">
+              <h2>Отзывы об Ольге Григорьевне</h2>
+              <p>
+                Только реальные отзывы с упоминанием врача — с Яндекс Карт, 2ГИС
+                и сайта.
+              </p>
+            </div>
+            <div class="spec-reviews__slider spec-slider swiper">
+              <div class="swiper-wrapper">
+                <div class="spec-reviews__card swiper-slide">
+                  <div>
+                    <h3>Анастасия</h3>
+                    <span class="spec-reviews__stars"
+                      >★★★★★</span
+                    >
+                    <span class="visually-hidden">5 из 5</span>
+                  </div>
+                  <p>
+                    Здесь будет реальный отзыв с<wbr /> упоминанием врача: 2–4
+                    предложения.
+                  </p>
+                  <div>
+                    <button class="btn-reset btn-brown" type="button">Консультация</button>
+                    <time datetime="2026-12-11">11.12.2026</time>
+                  </div>
+                </div>
+                <div class="spec-reviews__card swiper-slide">
+                  <div>
+                    <h3>Анастасия</h3>
+                    <span class="spec-reviews__stars"
+                      >★★★★★</span
+                    >
+                    <span class="visually-hidden">5 из 5</span>
+                  </div>
+                  <p>
+                    Здесь будет реальный отзыв с<wbr /> упоминанием врача: 2–4
+                    предложения.
+                  </p>
+                  <div>
+                    <button class="btn-reset btn-brown" type="button">Консультация</button>
+                    <time datetime="2026-12-11">11.12.2026</time>
+                  </div>
+                </div>
+              </div>
+              <div class="spec-slider__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spec-documents">
+          <div class="container">
+            <h2>Дипломы и<wbr /> сертификаты</h2>
+            <div class="spec-documents__slider spec-slider swiper">
+              <div class="swiper-wrapper">
+                <a
+                  class="swiper-slide"
+                  href="img/spec/certificate-cosmetology.jpg"
+                  data-fancybox="spec-documents"
+                >
+                  <img src="img/spec/certificate-cosmetology.jpg" alt="" />
+                  <span class="visually-hidden">Сертификат об обучении</span>
+                </a>
+                <a
+                  class="swiper-slide"
+                  href="img/spec/certificate-academie.jpg"
+                  data-fancybox="spec-documents"
+                >
+                  <img src="img/spec/certificate-academie.jpg" alt="" />
+                  <span class="visually-hidden">Сертификат Académie</span>
+                </a>
+                <a
+                  class="swiper-slide"
+                  href="img/spec/certificate-mesotherapy.jpg"
+                  data-fancybox="spec-documents"
+                >
+                  <img src="img/spec/certificate-mesotherapy.jpg" alt="" />
+                  <span class="visually-hidden">Сертификат по мезотерапии</span>
+                </a>
+                <a
+                  class="swiper-slide"
+                  href="img/spec/diploma.jpg"
+                  data-fancybox="spec-documents"
+                >
+                  <img src="img/spec/diploma.jpg" alt="" />
+                  <span class="visually-hidden">Диплом</span>
+                </a>
+              </div>
+              <div class="spec-slider__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="booking spec-booking" id="booking">
+          <div class="container">
+            <div class="booking__intro">
+              <h2>Записаться<br />к Ольге Григорьевне</h2>
+              <p>
+                Оставьте телефон — администратор<br />
+                подберёт удобный день приёма и ответит на вопросы
+              </p>
+              <div class="booking__links">
+                <a class="btn-hover-light" href="tel:+79293608560"
+                  >+7 (929) 360‑85‑60</a
+                >
+                <a class="btn-hover-light" href="#">
+                  <img src="img/icons/max-light.svg" alt="" />
+                  <span class="visually-hidden">MAX</span>
+                </a>
+                <a class="btn-hover-light" href="#">
+                  <img src="img/icons/vk-light.svg" alt="" />
+                  <span class="visually-hidden">ВКонтакте</span>
+                </a>
+              </div>
+            </div>
+            <form class="booking__form" method="post">
+              <label>
+                Как к вам обращаться
+                <input
+                  type="text"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Ваше имя"
+                  required
+                />
+              </label>
+              <label>
+                Телефон
+                <input
+                  class="mask"
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+              </label>
+              <div class="booking__contact">
+                <div>Как удобнее связаться</div>
+                <input type="hidden" name="contact" value="phone" />
+                <div>
+                  <button class="btn-reset active" type="button" value="phone">
+                    Позвонить
+                  </button>
+                  <button class="btn-reset" type="button" value="vk">
+                    Вконтакте
+                  </button>
+                  <button class="btn-reset" type="button" value="max">
+                    MAX
+                  </button>
+                </div>
+              </div>
+              <label class="booking__consent">
+                <input type="checkbox" name="consent" required />
+                <span>Даю согласие на обработку персональных данных</span>
+              </label>
+              <button class="btn-reset booking__btn btn-brown" type="submit">
+                Записаться на консультацию
+              </button>
+              <p class="booking__note">
+                Администратор перезвонит в рабочее время, ответит на вопросы и
+                подберёт время. Это ни к чему вас не обязывает.
+              </p>
+              <p class="booking__status" hidden></p>
+            </form>
+          </div>
+        </section>
+
+        <section class="spec-related">
+          <div class="container">
+            <div class="spec-related__intro">
+              <h2>Другие врачи-косметологи</h2>
+              <a class="spec-more" href="specialists.html"
+                >Все специалисты <span>→</span></a
+              >
+            </div>
+            <div class="spec-related__slider spec-slider swiper">
+              <div class="swiper-wrapper">
+                <div class="doctor-card swiper-slide">
+                  <img src="img/spec/ivchenko.jpg" alt="" />
+                  <div>
+                    <h3><span>Ивченко</span> Наталья Александровна</h3>
+                    <p>Врач-косметолог</p>
+                    <div class="doctor-card__tags">
+                      <p>123</p>
+                      <p>Опыт 123</p>
+                    </div>
+                    <div class="doctor-card__actions">
+                      <button class="btn-reset btn-hover-light modal" type="button">
+                        Записаться
+                      </button>
+                      <a class="spec-more" href="#">О враче <span>→</span></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-card swiper-slide">
+                  <img src="img/spec/ivchenko.jpg" alt="" />
+                  <div>
+                    <h3><span>Ивченко</span> Наталья Александровна</h3>
+                    <p>Врач-косметолог</p>
+                    <div class="doctor-card__tags">
+                      <p>123</p>
+                      <p>Опыт 123</p>
+                    </div>
+                    <div class="doctor-card__actions">
+                      <button class="btn-reset btn-hover-light modal" type="button">
+                        Записаться
+                      </button>
+                      <a class="spec-more" href="#">О враче <span>→</span></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-card swiper-slide">
+                  <img src="img/spec/ivchenko.jpg" alt="" />
+                  <div>
+                    <h3><span>Ивченко</span> Наталья Александровна</h3>
+                    <p>Врач-косметолог</p>
+                    <div class="doctor-card__tags">
+                      <p>123</p>
+                      <p>Опыт 123</p>
+                    </div>
+                    <div class="doctor-card__actions">
+                      <button class="btn-reset btn-hover-light modal" type="button">
+                        Записаться
+                      </button>
+                      <a class="spec-more" href="#">О враче <span>→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="spec-slider__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+      @include('partials/footer.html', {"profile": true, "homePrefix": "index.html"})
+    </div>
+  </body>
+</html>
